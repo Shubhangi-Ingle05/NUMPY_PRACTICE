@@ -234,19 +234,26 @@ print(np.random.choice(arr,5,replace=True))
 
 # 5. seed()
 # Q10. Set seed to 42 and generate 5 random integers between 1 and 100.
+import numpy as np
 
+np.random.seed(42)
+
+arr = np.random.randint(1, 100, size=5)
+
+print(arr)
 # Q11. Set seed to 10 and generate 5 random integers between 1 and 50.
+np.random.seed(10)
+asd=np.random.randint(1,50,size=5)
+print(asd)
 # Q12. Run the same seed twice and check whether outputs are identical.
+np.random.seed(42)
+arr1 = np.random.randint(1, 100, size=5)
+
+np.random.seed(10)
+arr2 = np.random.randint(1, 50, size=5)
+print(arr1)
+print(arr2)
 
 # =====================================
 # END OF MODULE 7
 # =====================================
-x=np.array([1,2,3,4])
-print(np.random.choice(x,size=3,replace=False))
-
-y=x.view()
-y[0]=12
-print(x,y)
-x="pythoon"
-y=x.replace("o","h",1)
-print(y)
