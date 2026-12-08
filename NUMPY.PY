@@ -244,9 +244,9 @@ print(np.random.choice(arr,5,replace=True))
 x=np.array([1,2,3,4])
 print(np.random.choice(x,size=3,replace=False))
 
-# y=x.view()
-# y[0]=12
-# print(x,y)
-# x="pythoon"
-# y=x.replace("o","h",1)
-# print(y)
+y=x.view()
+y[0]=12
+print(x,y)
+x="pythoon"
+y=x.replace("o","h",1)
+print(y)
