@@ -230,13 +230,23 @@ print(np.random.choice(arr,size=3))
 print(np.random.choice(arr, 4, replace=False))
 
 # Q9. Select 5 random elements with repetition.
-print(np.random.choice(arr,size=5,replace=True))
+print(np.random.choice(arr,5,replace=True))
 
 # 5. seed()
 # Q10. Set seed to 42 and generate 5 random integers between 1 and 100.
+
 # Q11. Set seed to 10 and generate 5 random integers between 1 and 50.
 # Q12. Run the same seed twice and check whether outputs are identical.
 
 # =====================================
 # END OF MODULE 7
 # =====================================
+x=np.array([1,2,3,4])
+print(np.random.choice(x,size=3,replace=False))
+
+# y=x.view()
+# y[0]=12
+# print(x,y)
+# x="pythoon"
+# y=x.replace("o","h",1)
+# print(y)
