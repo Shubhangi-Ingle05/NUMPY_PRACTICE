@@ -198,3 +198,45 @@ b = np.array([1, 2, 3])
 print(a + b)
 print(a * b)
 print(a - b)
+import numpy as np
+
+# =====================================
+# MODULE 7: NUMPY RANDOM MODULE
+# =====================================
+
+# 1. randint()
+# Q1. Generate 10 random integers between 1 and 100.
+print(np.random.randint(1,100,10))
+# Q2. Generate 5 random integers between 50 and 200.
+print(np.random.randint(50,200,5))
+# 2. rand()
+# Q3. Generate 5 random decimal numbers between 0 and 1.
+print(np.random.rand(5))
+# Q4. Generate a 3x3 array of random decimal numbers.
+arr = np.random.rand(3, 3)
+print(arr)
+# 3. randn()
+# Q5. Generate 5 random numbers using standard normal distribution.
+print(np.random.randn(5))
+# Q6. Generate a 3x3 array using randn().
+sss=np.random.randn(3,3)
+print(sss)
+# 4. choice()
+arr = np.array([10, 20, 30, 40, 50, 60,20])
+
+# Q7. Select 3 random elements from the array.
+print(np.random.choice(arr,size=3))
+# Q8. Select 4 random elements without repetition.
+print(np.random.choice(arr, 4, replace=False))
+
+# Q9. Select 5 random elements with repetition.
+print(np.random.choice(arr,size=5,replace=True))
+
+# 5. seed()
+# Q10. Set seed to 42 and generate 5 random integers between 1 and 100.
+# Q11. Set seed to 10 and generate 5 random integers between 1 and 50.
+# Q12. Run the same seed twice and check whether outputs are identical.
+
+# =====================================
+# END OF MODULE 7
+# =====================================
