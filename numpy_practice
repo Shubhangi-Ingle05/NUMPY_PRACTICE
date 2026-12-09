@@ -1,0 +1,515 @@
+
+# # import numpy as np
+
+# # # NUMPY FUNDAMENTALS
+# # sss = np.array([10, 20, 30, 40])
+# # print(sss)
+
+# # marks = np.array([85, 90, 76, 88, 95])
+# # print(np.max(marks))
+# # print(np.min(marks))
+# # print(np.mean(marks))
+
+# # price = np.array([100, 250, 150, 300, 200])
+# # print(np.sum(price))
+
+# # hhh = np.zeros((6, 3))
+# # print(hhh)
+# # print(hhh.dtype)
+# # print(hhh.shape)
+# # print(hhh.size)
+# # print(hhh.ndim)
+
+# # arr = np.ones((3, 4))
+# # print(arr)
+
+# # asd = np.ones((5, 2))
+# # ff = asd.astype(int)
+# # print(ff)
+# # print(asd.dtype)
+
+# # a = np.array([10.5, 20.5, 30.5], dtype='int')
+# # print(a)
+
+
+# # # MODULE 6: STATISTICAL AND MATHEMATICAL FUNCTIONS
+
+# # sales = np.array([1200, 1500, 1800, 2000, 2500, 3000, 3500])
+
+# # print(np.median(sales))
+
+# # sss = np.array([10, 20, 30, 40, 50, 60])
+# # print(np.median(sss))
+
+# # salary = np.array([1000, 2000, 3000, 4567, 9000, 7888, 3456, 12345, 7890])
+# # print(np.median(salary))
+
+# # print(np.std(sales))
+
+# # of = np.array([10, 10, 10, 10, 10])
+# # print(np.std(of))
+
+# # Marks = np.array([45, 25, 35, 65, 20])
+# # print(np.std(Marks))
+
+# # print(np.var(sales))
+
+# # The = np.array([5, 10, 15, 20, 25])
+# # print(np.var(The))
+
+# # price = np.array([100, 245, 345, 222, 342, 678])
+# # print(np.var(price))
+
+# # root = np.array([16, 25, 36, 49, 64])
+# # print(np.sqrt(root))
+
+# # j = np.array([100, 121, 144, 169])
+# # print(np.sqrt(j))
+
+# # num = np.array([34, 23, 45, 54, 21])
+# # print(np.sqrt(num))
+
+# # R = np.array([12.456, 15.678, 19.234])
+# # print(np.round(R, 2))
+
+# # p = np.array([45.678, 67.891, 89.456])
+# # print(np.round(p, 1))
+
+# # p = np.array([45.678, 67.891, 89.456, 33.222, 22.444])
+# # print(np.round(p, 0))
+
+
+# # # MODULE 4: INDEXING AND SLICING
+
+# # arr = np.array([10, 20, 30, 40, 50, 60, 70])
+
+# # print(arr[0])
+# # print(arr[3])
+# # print(arr[5])
+
+# # arr = np.array([15, 25, 35, 45, 55, 65, 75])
+
+# # print(arr[-1])
+# # print(arr[-2])
+# # print(arr[-4])
+
+# # numbers = np.array([100, 200, 300, 400, 500, 600])
+
+# # print(numbers[2])
+# # print(numbers[4])
+
+# # numbers[1] = 250
+# # print(numbers)
+
+# # data = np.array([
+# #     [10, 20, 30],
+# #     [40, 50, 60],
+# #     [70, 80, 90]
+# # ])
+
+# # print(data[0, 1])
+# # print(data[1, 2])
+# # print(data[2, 1])
+
+# # arr = np.array([10, 20, 30, 40, 50, 60, 70, 80])
+
+# # print(arr[1:5])
+# # print(arr[:5])
+# # print(arr[::2])
+
+# # marks = np.array([35, 80, 45, 90, 60, 25, 75, 50])
+
+# # print(marks[marks > 50])
+# # print(marks[marks < 40])
+# # print(marks[marks >= 60])
+
+# # sales = np.array([1000, 2000, 3000, 4000, 5000, 6000])
+
+# # print(sales[[0, 2, 4]])
+# # print(sales[[1, 3, 5]])
+# # print(sales[[2, 3, 5]])
+
+
+# # # MODULE 5: NUMPY ARRAY OPERATIONS
+
+# # arr = np.array([10, 20, 30, 40, 50])
+
+# # print(arr + 5)
+# # print(arr - 10)
+# # print(arr * 3)
+# # print(arr / 5)
+# # print(arr ** 2)
+# # print(arr % 3)
+
+# # arr = np.array([15, 25, 35, 45])
+
+# # print(arr + 10)
+# # print(arr * 2)
+# # print(arr / 5)
+# # print(arr - 5)
+
+# # a = np.array([10, 20, 30, 40])
+# # b = np.array([2, 4, 5, 8])
+
+# # print(a + b)
+# # print(a - b)
+# # print(a * b)
+# # print(a / b)
+
+# # arr = np.array([10, 25, 35, 45, 50, 60])
+
+# # print(arr[arr > 30])
+# # print(arr[arr < 40])
+# # print(arr[arr == 50])
+# # print(arr[arr != 25])
+# # print(arr[arr >= 45])
+
+# # arr = np.array([10, 20, 30, 40, 50, 60])
+
+# # print(np.logical_and(arr > 20, arr < 50))
+# # print(np.logical_or(arr < 20, arr > 50))
+# # print(np.logical_not(arr > 30))
+
+# # marks = np.array([75, 80, 65, 90, 85])
+
+# # print(np.sum(marks))
+# # print(np.max(marks))
+# # print(np.min(marks))
+# # print(np.average(marks))
+
+# # sales = np.array([
+# #     [100, 200, 300],
+# #     [400, 500, 600],
+# #     [150, 250, 350]
+# # ])
+
+# # print(np.sum(sales, axis=0))
+# # print(np.sum(sales, axis=1))
+# # print(np.max(sales, axis=0))
+# # print(np.mean(sales, axis=1))
+
+# # a = np.array([
+# #     [10, 20, 30],
+# #     [40, 50, 60]
+# # ])
+
+# # b = np.array([1, 2, 3])
+
+# # print(a + b)
+# # print(a * b)
+# # print(a - b)
+# # import numpy as np
+
+# # # =====================================
+# # # MODULE 7: NUMPY RANDOM MODULE
+# # # =====================================
+
+# # # 1. randint()
+# # # Q1. Generate 10 random integers between 1 and 100.
+# # print(np.random.randint(1,100,10))
+# # # Q2. Generate 5 random integers between 50 and 200.
+# # print(np.random.randint(50,200,5))
+# # # 2. rand()
+# # # Q3. Generate 5 random decimal numbers between 0 and 1.
+# # print(np.random.rand(5))
+# # # Q4. Generate a 3x3 array of random decimal numbers.
+# # arr = np.random.rand(3, 3)
+# # print(arr)
+# # # 3. randn()
+# # # Q5. Generate 5 random numbers using standard normal distribution.
+# # print(np.random.randn(5))
+# # # Q6. Generate a 3x3 array using randn().
+# # sss=np.random.randn(3,3)
+# # print(sss)
+# # # 4. choice()
+# # arr = np.array([10, 20, 30, 40, 50, 60,20])
+
+# # # Q7. Select 3 random elements from the array.
+# # print(np.random.choice(arr,size=3))
+# # # Q8. Select 4 random elements without repetition.
+# # print(np.random.choice(arr, 4, replace=False))
+
+# # # Q9. Select 5 random elements with repetition.
+# # print(np.random.choice(arr,5,replace=True))
+
+# # # 5. seed()
+# # # Q10. Set seed to 42 and generate 5 random integers between 1 and 100.
+# # import numpy as np
+
+# # np.random.seed(42)
+
+# # arr = np.random.randint(1, 100, size=5)
+
+# # print(arr)
+# # # Q11. Set seed to 10 and generate 5 random integers between 1 and 50.
+# # np.random.seed(10)
+# # asd=np.random.randint(1,50,size=5)
+# # print(asd)
+# # # Q12. Run the same seed twice and check whether outputs are identical.
+# # # First output
+# # np.random.seed(42)
+# # arr1 = np.random.randint(1, 100, size=5)
+
+# # # Second output
+# # np.random.seed(42)
+# # arr2 = np.random.randint(1, 100, size=5)
+
+# # print(arr1)
+# # print(arr2)
+
+# # # =====================================
+# # # END OF MODULE 7
+# # # =====================================
+# # sales = np.array([100, 200, 300, 400, 500, 600])
+
+# # monthly_sales = sales.reshape(2, 3)
+# # import numpy as np
+# # sales = np.array([100, 200, 300, 400, 500, 600])
+
+# # monthly_sales = sales.reshape(2, 3)
+# # print(monthly_sales)
+# # import numpy as np
+
+# # a = np.array([1, 2])
+# # b = np.array([3, 4])
+
+# # print(np.vstack((a, b)))
+# import numpy as np
+
+# # 1. RESHAPE()
+# # Create an array from 1 to 12.
+# # Convert it into 3 rows and 4 columns.
+# a = np.arange(1,13)
+# print(a.reshape(3,4))
+
+# # 2. FLATTEN()
+# # Create a 2D array [[1, 2], [3, 4], [5, 6]].
+# # Convert it into a 1D array using flatten().
+# b = np.arange(1,7)
+# c=b.reshape(3,2)
+# print(c.flatten())
+# # 3. RAVEL()
+# # Create a 2D array [[1,2],[3,4]] 
+# # Convert it into a 1D array using ravel().
+# # y=np.arange(10,50,10)
+# # z=y.reshape(2,2)
+# z=np.array([[1,2],[3,4]] )
+# print(z.ravel())
+
+
+# # 4. TRANSPOSE()
+# # Create a 2D array [[1, 2, 3], [4, 5, 6]].
+# # Convert rows into columns using transpose().
+# t = np.arange(1,7)
+# h =t.reshape(2,3)
+# print(h.transpose())
+# # print(t)
+
+# # 5. RESIZE()
+# # Create an array [10, 20, 30, 40].
+# # Increase its size to 6 elements.
+# # Then decrease its size to 2 elements.
+# # print(np.resize(d, (6,)))
+# # print(np.resize(d, (2,)))
+# #  5. RESIZE()
+# # Create an array [10, 20, 30, 40].
+# # Increase its size to 6 elements.
+# # Then decrease its size to 2 elements.
+# d=np.array([10, 20, 30, 40])
+# print(np.resize(d, (6,)))
+# print(np.resize(d, (2,)))
+
+
+# # 6. CONCATENATE()
+# # Create two arrays:
+# # a = [10, 20, 30]
+# # b = [40, 50, 60]
+# # Join both arrays using concatenate().
+
+# a = np.array([1, 2, 3])
+# b = np.array([4, 5, 6])
+
+# print(np.concatenate((a, b)))
+# # 7. STACK()
+# # Create two arrays:
+# # a = [1, 2, 3]
+# # b = [4, 5, 6]
+# # Combine them using stack() with axis=0.
+# c =np.array([1, 2, 3])
+# d =np.array([4, 5, 6])
+# print(np.stack((c,d),axis=0))
+
+# # 8. VSTACK()
+# # Use the same arrays.
+# # Combine them vertically using vstack().
+# print(np.vstack((c,d)))
+
+# # 9. HSTACK()
+# # Use the same arrays.
+# # Combine them horizontally using hstack().
+# print(np.hstack((c,d)))
+
+# # 10. SPLIT()
+# # Create an array from 1 to 12.
+# # Divide it into 4 equal parts using split().
+# # k  = np.arange(1,13)
+
+# # print(np.split(k,4))
+# # a = np.array([10, 20, 30, 40, 50])
+
+# # print(a[a > 25])
+# # a = np.array([5, 15, 25, 35, 45])
+# # print(np.clip(a, 1,10))
+# import numpy as np
+
+# # 1. BOOLEAN INDEXING
+# # Create an array [10, 20, 30, 40, 50].
+# # Select values greater than 25.
+# an = np.array([10, 20, 30, 40, 50])
+# print(an[an>25])
+
+# # 2. FILTERING
+# # Create an array [11, 20, 33, 40, 55, 60].
+# # Extract only even numbers.
+# f=np.array([11, 20, 33, 40, 55, 60])
+# print(f[f%2==0])
+
+# # 3. np.where()
+# # Create an array [10, 25, 30, 15, 40].
+# # Find the index positions of values greater than 20.
+# j=np.array([10, 25, 30, 15, 40])
+# print(np.where(j>20))
+
+# # 4. np.any()
+# # Create an array [10, 20, 30, 40].
+# # Check whether at least one value is greater than 35.
+# k=np.array([10, 20, 30, 40])
+# print(np.any(k>35))
+
+# # 5. np.all()
+# # Create an array [15, 20, 25, 30].
+# # Check whether all values are greater than 10.
+# o = np.array([15, 20, 25, 30])
+# print(np.all(o > 10))
+# # 6. np.unique()
+# # Create an array [10, 20, 20, 30, 30, 40, 40].
+# # Remove duplicate values.
+# x=np.array( [10, 20, 20, 30, 30, 40, 40])
+# print(np.unique(x))
+
+# # 7. np.delete()
+# # Create an array [100, 200, 300, 400, 500].
+# # Delete the element at index 2.
+# q = np.array([100, 200, 300, 400, 500])
+# print(np.delete(q,2))
+# # 8. np.append()
+# # Create an array [10, 20, 30].
+# # Add 40 at the end.
+# kl = np.array([10,20,30])
+# print(np.append(kl,40))
+
+# # 9. np.insert()
+# # Create an array [10, 20, 30, 40].
+# # Insert 15 at index 1.
+# kk=np.array([10, 20, 30, 40])
+# print(np.insert(kk,1,15))
+
+# # 10. np.clip()
+# # Create an array [5, 15, 25, 35, 45].
+# # Limit all values between 10 and 30.
+# hh=np.array([5, 15, 25, 35, 45])
+# print(np.clip(hh,10,30))
+
+import numpy as np
+
+# 1. Create a 1D array from 10 to 50.
+a = np.arange(10,50,10)
+print(a)
+# 2. Create a 2D array with 3 rows and 3 columns.
+x=np.arange(1,10)
+z=x.reshape(3,3)
+print(z)
+
+# 3. Create an array using np.arange() from 1 to 20.
+n=np.arange(1,21)
+print(n)
+# 4. Extract the first 3 elements using slicing.
+p=np.array([1,2,3,4,5])
+print(p[0:3])
+# 5. Add, subtract and multiply two arrays.
+ad =np.array([22,23,24,25,26])
+da =np.array([10,20,30,11,12])
+print(ad+da)
+print(da-ad)
+print(ad*da)
+# 6. Find mean, median, sum and standard deviation.
+g =np.array([22,23,24,25,26])
+print(np.mean(g))
+print(np.median(g))
+print(np.sum(g))
+print(np.std(g))
+# 7. Generate 10 random integers between 1 and 100.
+w =np.random.randint(1,100,size=10)
+print(w)
+# 8. Reshape an array of 12 elements into 3 rows and 4 columns.
+r = np.array([1,2,3,4,5,6,7,8,9,11,12,13])
+print(np.reshape(r,(3,4)))
+# 9. Flatten a 2D array into 1D.
+r=np.array([[1,2,3],[4,5,6]])
+print(r.flatten())
+# 10. Filter all values greater than 25 using Boolean indexing.
+r = np.array([30,11,12,13])
+print(r[r>25])
+# 11. Use np.where() to replace values below 50 with 0.
+s = np.array([30,50,12,13])
+print(s)
+print(np.where(s==50,0,s))
+
+# 12. Use np.unique() to find unique values in an array.
+sd = np.array([11,11,23,44,34,55])
+print(np.unique(sd))
+
+import numpy as np
+
+# Q1. Create an array from 10 to 100 with a step of 10.
+a = np.arange(10,100,10)
+print(a)
+# Q2. Create a 3x3 array using np.array().
+b = np.array([[1,2,3],[3,4,5],[8,9,7]])
+print(b)
+# Q3. Find the shape, size and dimensions of an array.
+c = np.array([[1,2,3],[3,4,5],[8,9,7]])
+print(np.shape(c))
+print(np.size(c))
+print(np.ndim(c))
+
+
+# Q4. Extract values greater than 50.
+w = np.array([56,54,33,22,99])
+print(w[w>50])
+
+# Q5. Find mean, median and standard deviation.
+w = np.array([56,54,33,22,99])
+print(np.mean(w))
+print(np.median(w))
+print(np.std(w))
+# Q6. Replace all values below 40 with 0 using np.where().
+x = np.array([20, 30, 45, 60, 15, 80])
+print(np.where(x < 40, 0, x))
+# Q7. Sort an array in ascending order.
+v = np.array([20, 30, 45, 60, 15, 80])
+print(np.sort(v))
+
+# Q8. Remove duplicate values using np.unique().
+v = np.array([20, 20, 45, 60, 15, 80])
+print(np.unique(v))
+
+# Q9. Reshape 12 elements into 3 rows and 4 columns.
+d=np.arange(1,13)
+u=np.reshape(d,[3,4])
+print(u)
+# Q10. Find the sum column-wise and row-wise using axis.
+r=np.arange(1,13)
+a=r.reshape(3,4)
+print(np.sum(a, axis=0))
+print(np.sum(a, axis=1))

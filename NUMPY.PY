@@ -246,14 +246,20 @@ np.random.seed(10)
 asd=np.random.randint(1,50,size=5)
 print(asd)
 # Q12. Run the same seed twice and check whether outputs are identical.
+# First output
 np.random.seed(42)
 arr1 = np.random.randint(1, 100, size=5)
 
-np.random.seed(10)
-arr2 = np.random.randint(1, 50, size=5)
+# Second output
+np.random.seed(42)
+arr2 = np.random.randint(1, 100, size=5)
+
 print(arr1)
 print(arr2)
 
 # =====================================
 # END OF MODULE 7
 # =====================================
+sales = np.array([100, 200, 300, 400, 500, 600])
+
+monthly_sales = sales.reshape(2, 3)
